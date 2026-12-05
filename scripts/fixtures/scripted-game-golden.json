@@ -1,0 +1,2580 @@
+{
+ "games": [
+  {
+   "preset": "mm-current-6",
+   "seed": 300,
+   "minutes": 8,
+   "churn": false,
+   "calls": 21367,
+   "checkpoints": [
+    {
+     "call": 240,
+     "deliveries": 0,
+     "time_ms": 3967,
+     "steps": 238,
+     "game_over": false,
+     "digest": "sha256:b727462b52cf33d11b43ac83b295cd04f0ce6512fae805eba595c56d32a27081"
+    },
+    {
+     "call": 480,
+     "deliveries": 0,
+     "time_ms": 7967,
+     "steps": 478,
+     "game_over": false,
+     "digest": "sha256:f7ed945a0f9e8c5ee51fdd39692a0699826bf7cc0e1c2f0dcefae61ef363813e"
+    },
+    {
+     "call": 720,
+     "deliveries": 0,
+     "time_ms": 11967,
+     "steps": 718,
+     "game_over": false,
+     "digest": "sha256:fba241700c752b3a919287fc0329f2ecabbfb55f3f229f0472d55b8d80fdaa3e"
+    },
+    {
+     "call": 960,
+     "deliveries": 0,
+     "time_ms": 15934,
+     "steps": 956,
+     "game_over": false,
+     "digest": "sha256:28f433405bf9d4449c002acda6d4cdf45861e9a63b3fe458759e617e2aeb205a"
+    },
+    {
+     "call": 1200,
+     "deliveries": 0,
+     "time_ms": 19934,
+     "steps": 1196,
+     "game_over": false,
+     "digest": "sha256:8961651196af2cb7bc9278c1c49c13092edab8b2a5b23d07c404c5114708db77"
+    },
+    {
+     "call": 1440,
+     "deliveries": 0,
+     "time_ms": 23934,
+     "steps": 1436,
+     "game_over": false,
+     "digest": "sha256:a404f5aad862d33e8c21f43db605fd7ba67a604b697ccc3bb2b498971d008ef4"
+    },
+    {
+     "call": 1680,
+     "deliveries": 0,
+     "time_ms": 27934,
+     "steps": 1676,
+     "game_over": false,
+     "digest": "sha256:1cc8db033ff72cc346ffb0c2a982a7ce7a8e37da8437ba2c1773a212ccc0753f"
+    },
+    {
+     "call": 1920,
+     "deliveries": 1,
+     "time_ms": 31934,
+     "steps": 1916,
+     "game_over": false,
+     "digest": "sha256:03e897006734fcefad14fa2f8d130373a4ea37ce86c13d16389a4d25ea52b2df"
+    },
+    {
+     "call": 2160,
+     "deliveries": 1,
+     "time_ms": 35934,
+     "steps": 2156,
+     "game_over": false,
+     "digest": "sha256:2b446fcf804daecfa269fb4b59064526f930fb0ee2ee1ff56f74008a95b24dc4"
+    },
+    {
+     "call": 2400,
+     "deliveries": 1,
+     "time_ms": 39934,
+     "steps": 2396,
+     "game_over": false,
+     "digest": "sha256:35c00df92cc058c026369501fbd01c818379ce1415eef31a8488e36fded41783"
+    },
+    {
+     "call": 2640,
+     "deliveries": 1,
+     "time_ms": 43900,
+     "steps": 2634,
+     "game_over": false,
+     "digest": "sha256:5198697f0230c648bc2f06d3c2ad0010759c97f485414c55fa005708674f0847"
+    },
+    {
+     "call": 2880,
+     "deliveries": 2,
+     "time_ms": 47900,
+     "steps": 2874,
+     "game_over": false,
+     "digest": "sha256:1689d58d83ed8a6cb2dc9f4b36ea5767d74f78b48b0df30073ea0200fff35642"
+    },
+    {
+     "call": 3120,
+     "deliveries": 3,
+     "time_ms": 51900,
+     "steps": 3114,
+     "game_over": false,
+     "digest": "sha256:61ff77f31907e31d43f31c75077f68a625d975168011d65dd1c039975825fee5"
+    },
+    {
+     "call": 3360,
+     "deliveries": 3,
+     "time_ms": 55900,
+     "steps": 3354,
+     "game_over": false,
+     "digest": "sha256:28fcec8e66c5f8bf1d5bdc88e5e76f7dc8fd80704b02c5a8c46ede1c75fd6e7b"
+    },
+    {
+     "call": 3600,
+     "deliveries": 4,
+     "time_ms": 59900,
+     "steps": 3594,
+     "game_over": false,
+     "digest": "sha256:3ca33d7ac37711fb82e679f0b4bd6774adb611107190ee106611900b44881ccd"
+    },
+    {
+     "call": 3840,
+     "deliveries": 4,
+     "time_ms": 63900,
+     "steps": 3834,
+     "game_over": false,
+     "digest": "sha256:f2b24ecbd2a792d018cdd356df2d87b50391086300f53b79642ee379039a6e25"
+    },
+    {
+     "call": 4080,
+     "deliveries": 7,
+     "time_ms": 67900,
+     "steps": 4074,
+     "game_over": false,
+     "digest": "sha256:e5ef9afa904d4defe0b90e195b2f7b6deba10d54a378d127728c9465931dddf7"
+    },
+    {
+     "call": 4320,
+     "deliveries": 8,
+     "time_ms": 71884,
+     "steps": 4313,
+     "game_over": false,
+     "digest": "sha256:58d1a50d8af5bf52d45ddd314b7a52d2aefb19f4d8406217845f6593cbfab3ab"
+    },
+    {
+     "call": 4560,
+     "deliveries": 8,
+     "time_ms": 75867,
+     "steps": 4552,
+     "game_over": false,
+     "digest": "sha256:a7ab1c4b928cf65dd06a892eb7dfa637660aa9ca65e57d8f6a0abb1812570844"
+    },
+    {
+     "call": 4800,
+     "deliveries": 8,
+     "time_ms": 79850,
+     "steps": 4791,
+     "game_over": false,
+     "digest": "sha256:71f0f2a111ca0ec8627afcf8a9bd76864493068dc308641566f94f2d5b6f29db"
+    },
+    {
+     "call": 5040,
+     "deliveries": 8,
+     "time_ms": 83834,
+     "steps": 5030,
+     "game_over": false,
+     "digest": "sha256:3047c50a6b3bfc0fcd679d1fdf698ef4189e8cb3002dedb49383d2ff75a658d0"
+    },
+    {
+     "call": 5280,
+     "deliveries": 13,
+     "time_ms": 87834,
+     "steps": 5270,
+     "game_over": false,
+     "digest": "sha256:c9c1db62715d2a30288b12fcae80a1ef8a5cdcd8eebb535e0ae1914f2c145708"
+    },
+    {
+     "call": 5520,
+     "deliveries": 14,
+     "time_ms": 91817,
+     "steps": 5509,
+     "game_over": false,
+     "digest": "sha256:68ed8c1a9e8c7cd244eabd2093b6963bf92392bd13540f640c4bd449ecd92597"
+    },
+    {
+     "call": 5760,
+     "deliveries": 15,
+     "time_ms": 95800,
+     "steps": 5748,
+     "game_over": false,
+     "digest": "sha256:bbe9a34961240d463741cb4e4efce70239705e27f1b0a736b9fbf9c8f143687b"
+    },
+    {
+     "call": 6000,
+     "deliveries": 16,
+     "time_ms": 99784,
+     "steps": 5987,
+     "game_over": false,
+     "digest": "sha256:9e6b54a96c5972fa4b51348a5ec51961b1999976c597cc06cc98b5783a88e93f"
+    },
+    {
+     "call": 6240,
+     "deliveries": 16,
+     "time_ms": 103767,
+     "steps": 6226,
+     "game_over": false,
+     "digest": "sha256:13b4b5797d9a9ff04b77f2481c0880b9ab2bcd35b2a7e95716362750a3dfa63f"
+    },
+    {
+     "call": 6480,
+     "deliveries": 16,
+     "time_ms": 107750,
+     "steps": 6465,
+     "game_over": false,
+     "digest": "sha256:173ed830b0b7a3c962d67fcba130a6c661d5c71f7869728900bb38ff0cf4ee1c"
+    },
+    {
+     "call": 6720,
+     "deliveries": 17,
+     "time_ms": 111734,
+     "steps": 6704,
+     "game_over": false,
+     "digest": "sha256:f5b2557f414be8efe9be4076ffc61e748bd88ba21ab6c1b2fab08210c02ee503"
+    },
+    {
+     "call": 6960,
+     "deliveries": 17,
+     "time_ms": 115734,
+     "steps": 6944,
+     "game_over": false,
+     "digest": "sha256:5cd9c861bcf63c561a68627518adeb711f00c6699d0df91225cf6342217a8239"
+    },
+    {
+     "call": 7200,
+     "deliveries": 21,
+     "time_ms": 119717,
+     "steps": 7183,
+     "game_over": false,
+     "digest": "sha256:867ca32cfe770ba497a0695ce2e75c56e0bab7b0e8260c8da2ed62284516b12b"
+    },
+    {
+     "call": 7440,
+     "deliveries": 21,
+     "time_ms": 123684,
+     "steps": 7421,
+     "game_over": false,
+     "digest": "sha256:c6a62bb9ee9d368f1679964f8e503b9b421c787185c648f59f4f73351a6b83b2"
+    },
+    {
+     "call": 7680,
+     "deliveries": 24,
+     "time_ms": 127684,
+     "steps": 7661,
+     "game_over": false,
+     "digest": "sha256:9c776cdd367f125c3052becf614f713cb9a5a34ad1cfc96ab6a2d11a411ec351"
+    },
+    {
+     "call": 7920,
+     "deliveries": 25,
+     "time_ms": 131667,
+     "steps": 7900,
+     "game_over": false,
+     "digest": "sha256:b9f5e17a449fe11a05732566718fa3c2dda5cb4f97d8069f8f4618d846fd9358"
+    },
+    {
+     "call": 8160,
+     "deliveries": 28,
+     "time_ms": 135650,
+     "steps": 8139,
+     "game_over": false,
+     "digest": "sha256:226f35bcc5ccf2e43ac9a91bccaafa51e4ed5d64bdd2e7824d44b09e6a2c2f45"
+    },
+    {
+     "call": 8400,
+     "deliveries": 29,
+     "time_ms": 139634,
+     "steps": 8378,
+     "game_over": false,
+     "digest": "sha256:cfbe4358d0ae7e1a60d50ac197150747f1f25965e3fded18fc35f319d38309d8"
+    },
+    {
+     "call": 8640,
+     "deliveries": 29,
+     "time_ms": 143617,
+     "steps": 8617,
+     "game_over": false,
+     "digest": "sha256:56b8d141ed2a4ad95fbc1697e342f54ab288fbe4dcc0753ec07fc567dfed6381"
+    },
+    {
+     "call": 8880,
+     "deliveries": 30,
+     "time_ms": 147567,
+     "steps": 8854,
+     "game_over": false,
+     "digest": "sha256:7d5f16dbd6d6c51c08e7744845905b4f1eb7aee36f4252431068f346f89b7d04"
+    },
+    {
+     "call": 9120,
+     "deliveries": 31,
+     "time_ms": 151550,
+     "steps": 9093,
+     "game_over": false,
+     "digest": "sha256:dfea1afa3c9ab3118e46dc2e03f92a7201ce76a489cd28becb3d4ed3246cab24"
+    },
+    {
+     "call": 9360,
+     "deliveries": 33,
+     "time_ms": 155534,
+     "steps": 9332,
+     "game_over": false,
+     "digest": "sha256:dfeb7318442dcda4f21fbbe6a3b9d329e958925cd5d221b7e6880b2f71f9803f"
+    },
+    {
+     "call": 9600,
+     "deliveries": 33,
+     "time_ms": 159517,
+     "steps": 9571,
+     "game_over": false,
+     "digest": "sha256:90abaf970af0ef77744a91999124c8e68c9a8cef9b239b22be78d0562ba6bcb7"
+    },
+    {
+     "call": 9840,
+     "deliveries": 33,
+     "time_ms": 163500,
+     "steps": 9810,
+     "game_over": false,
+     "digest": "sha256:6726f091b99a3d418ad05eb294aebd5bbe82c409ae59facb38d4ca9c5af5fd95"
+    },
+    {
+     "call": 10080,
+     "deliveries": 33,
+     "time_ms": 167500,
+     "steps": 10050,
+     "game_over": false,
+     "digest": "sha256:ae283a30a2be11773a6c93ddccac62e1ccefae13f3ab68431e8d2502ca5c427b"
+    },
+    {
+     "call": 10320,
+     "deliveries": 40,
+     "time_ms": 171484,
+     "steps": 10289,
+     "game_over": false,
+     "digest": "sha256:c957c890d6581dd4741f26ab513b2ddf28138945fbf518f34c9e1259c710af8c"
+    },
+    {
+     "call": 10560,
+     "deliveries": 41,
+     "time_ms": 175450,
+     "steps": 10527,
+     "game_over": false,
+     "digest": "sha256:9cf668e27b136c536e1efc98ab3024bf3945e4088e8f157d8ccf61f2509476e7"
+    },
+    {
+     "call": 10800,
+     "deliveries": 43,
+     "time_ms": 179434,
+     "steps": 10766,
+     "game_over": false,
+     "digest": "sha256:bb1f31755e0a75ab375f9b3a827e2bfd6aa51ca3899924332a732e03b022d70a"
+    },
+    {
+     "call": 11040,
+     "deliveries": 44,
+     "time_ms": 183434,
+     "steps": 11006,
+     "game_over": false,
+     "digest": "sha256:e8f4c57bd54767d9fc29da3aaf38db6afb7cb3aaa2c6e4ab5e09d05fd64230a0"
+    },
+    {
+     "call": 11280,
+     "deliveries": 51,
+     "time_ms": 187417,
+     "steps": 11245,
+     "game_over": false,
+     "digest": "sha256:055dd4f1f2615e5b5f1a3ffb1f242a89af986104a2b20f89f0e2453c55623663"
+    },
+    {
+     "call": 11520,
+     "deliveries": 51,
+     "time_ms": 191400,
+     "steps": 11484,
+     "game_over": false,
+     "digest": "sha256:e545d4765e9cfeefa0224f7874b52c9ded4f075323f0e42570799be891e64227"
+    },
+    {
+     "call": 11760,
+     "deliveries": 52,
+     "time_ms": 195384,
+     "steps": 11723,
+     "game_over": false,
+     "digest": "sha256:46f7aade42d7242d9524a26b24d5118261e070546ab5db8d1311176a87fc6e8d"
+    },
+    {
+     "call": 12000,
+     "deliveries": 52,
+     "time_ms": 199367,
+     "steps": 11962,
+     "game_over": false,
+     "digest": "sha256:c87169cb717116bbb4b846c80dd4bd39c1f5b0a2bd2a7e4618a2c6ab5f828546"
+    },
+    {
+     "call": 12240,
+     "deliveries": 54,
+     "time_ms": 203350,
+     "steps": 12201,
+     "game_over": false,
+     "digest": "sha256:595467b46caa7a7e528ef8ef57f7a1602110d0d15092b1e3e2346146e026d55d"
+    },
+    {
+     "call": 12480,
+     "deliveries": 54,
+     "time_ms": 207334,
+     "steps": 12440,
+     "game_over": false,
+     "digest": "sha256:5dafc3a07e98900e3cf292edb80b0aaacebd48f5cfac57f2355cd6d53c66d554"
+    },
+    {
+     "call": 12720,
+     "deliveries": 54,
+     "time_ms": 211317,
+     "steps": 12679,
+     "game_over": false,
+     "digest": "sha256:279be53a60584d71a2aba6315704dc607bba49ece4796715a1fea00d66991ba2"
+    },
+    {
+     "call": 12960,
+     "deliveries": 54,
+     "time_ms": 215300,
+     "steps": 12918,
+     "game_over": false,
+     "digest": "sha256:090c6509b0fe133f0b23aa2a2de1d277cb1970faa1ba64c9a8e08c79fd3040d4"
+    },
+    {
+     "call": 13200,
+     "deliveries": 59,
+     "time_ms": 219300,
+     "steps": 13158,
+     "game_over": false,
+     "digest": "sha256:11521ae9cc74945f3debb57d9209cbffdce88c3fb498743c9ebfb050919a7d6a"
+    },
+    {
+     "call": 13440,
+     "deliveries": 59,
+     "time_ms": 223284,
+     "steps": 13397,
+     "game_over": false,
+     "digest": "sha256:cc24c0cd77ba4de4055773526e13743de2383fba20e69e367c80e859617d18a9"
+    },
+    {
+     "call": 13680,
+     "deliveries": 62,
+     "time_ms": 227267,
+     "steps": 13636,
+     "game_over": false,
+     "digest": "sha256:09081f9a8318ce71788e61e341e362bd5cc3e1eaa2b77095318866d8a0ee9f3a"
+    },
+    {
+     "call": 13920,
+     "deliveries": 62,
+     "time_ms": 231250,
+     "steps": 13875,
+     "game_over": false,
+     "digest": "sha256:c542c7dd8314c664e5b3e50fffbd06cad348858a87e5a833a644cfb549c427eb"
+    },
+    {
+     "call": 14160,
+     "deliveries": 62,
+     "time_ms": 235234,
+     "steps": 14114,
+     "game_over": false,
+     "digest": "sha256:be4233d49fb912dbe935be91194791ece1f8733dee5275dc03dcbe633204b5ce"
+    },
+    {
+     "call": 14400,
+     "deliveries": 72,
+     "time_ms": 239234,
+     "steps": 14354,
+     "game_over": false,
+     "digest": "sha256:ca86f8a07a0c13364f70ad533e39075173ed363cb56097f7c23cefb57bbf9739"
+    },
+    {
+     "call": 14640,
+     "deliveries": 72,
+     "time_ms": 243217,
+     "steps": 14593,
+     "game_over": false,
+     "digest": "sha256:e336d16145f9773ef2bb30a55205be59de263c4a0f25f78c893e3cb0c86f62aa"
+    },
+    {
+     "call": 14880,
+     "deliveries": 73,
+     "time_ms": 247200,
+     "steps": 14832,
+     "game_over": false,
+     "digest": "sha256:c00a09a5c6dce38c6d562c1ee6e5d1c2d75480846d486bab6a5218c5dd8b1777"
+    },
+    {
+     "call": 15120,
+     "deliveries": 73,
+     "time_ms": 251184,
+     "steps": 15071,
+     "game_over": false,
+     "digest": "sha256:b2a52b6b19f38e059370b0f0b7af93eac95318c31edb28661006007a38b0ffaa"
+    },
+    {
+     "call": 15360,
+     "deliveries": 77,
+     "time_ms": 255167,
+     "steps": 15310,
+     "game_over": false,
+     "digest": "sha256:9e9ad40d3eceaa15eb9030868df5ff9a68882e813762143d64402b189d6ff224"
+    },
+    {
+     "call": 15600,
+     "deliveries": 80,
+     "time_ms": 259150,
+     "steps": 15549,
+     "game_over": false,
+     "digest": "sha256:38d28b1bd4eb7928debdc70ec92381507e45a06413d9b9e4011798e008695bd1"
+    },
+    {
+     "call": 15840,
+     "deliveries": 81,
+     "time_ms": 263150,
+     "steps": 15789,
+     "game_over": false,
+     "digest": "sha256:df153130625523b439962f5fca0576085ef34a4943d45eba9727f95307f5d7c9"
+    },
+    {
+     "call": 16080,
+     "deliveries": 84,
+     "time_ms": 267134,
+     "steps": 16028,
+     "game_over": false,
+     "digest": "sha256:8f910a15515dab529159c45c926640e749c0a711c6e30f5ebd3f9692f3db5f4d"
+    },
+    {
+     "call": 16320,
+     "deliveries": 85,
+     "time_ms": 271117,
+     "steps": 16267,
+     "game_over": false,
+     "digest": "sha256:f412d14b0234ee66020a84a3cf32a89507d689ee3763144d42028def7f755235"
+    },
+    {
+     "call": 16560,
+     "deliveries": 87,
+     "time_ms": 275100,
+     "steps": 16506,
+     "game_over": false,
+     "digest": "sha256:4d21bf8afec3ba819f128966b3ee144776ae5b41eb871b93627e7dca6e7178c0"
+    },
+    {
+     "call": 16800,
+     "deliveries": 88,
+     "time_ms": 279084,
+     "steps": 16745,
+     "game_over": false,
+     "digest": "sha256:2631c5fc85817d65f8dd98b097dd0f1d2d626f8e5e2a90d44b8e07f5152fc63b"
+    },
+    {
+     "call": 17040,
+     "deliveries": 89,
+     "time_ms": 283067,
+     "steps": 16984,
+     "game_over": false,
+     "digest": "sha256:7e5286e3903bc7523d1fd251c26a5641542a73182d2b4f5e466f3cf8d1157a81"
+    },
+    {
+     "call": 17280,
+     "deliveries": 90,
+     "time_ms": 287000,
+     "steps": 17220,
+     "game_over": false,
+     "digest": "sha256:e0a7932ed6a481c70150326c2c7cb32bba6754680034c94f626c9fd3df30bb58"
+    },
+    {
+     "call": 17520,
+     "deliveries": 91,
+     "time_ms": 291000,
+     "steps": 17460,
+     "game_over": false,
+     "digest": "sha256:1fc1209a79673fab98c65ad7ec0890af1a704f5f7e03db708632411904628d75"
+    },
+    {
+     "call": 17760,
+     "deliveries": 97,
+     "time_ms": 294984,
+     "steps": 17699,
+     "game_over": false,
+     "digest": "sha256:b77182fc0af59ce860594d1b8bc7fe5c0208809e9aa98b66cd93d1702927768a"
+    },
+    {
+     "call": 18000,
+     "deliveries": 98,
+     "time_ms": 298967,
+     "steps": 17938,
+     "game_over": false,
+     "digest": "sha256:1276502043b89188d19a4aca941067fe7e63431694e3af4a5351935739c8b560"
+    },
+    {
+     "call": 18240,
+     "deliveries": 98,
+     "time_ms": 302950,
+     "steps": 18177,
+     "game_over": false,
+     "digest": "sha256:8afbd6d3da9ff3a9b0ec64026f7d27126a67b14a5ed220b577fe83c4c3d4d8e3"
+    },
+    {
+     "call": 18480,
+     "deliveries": 100,
+     "time_ms": 306934,
+     "steps": 18416,
+     "game_over": false,
+     "digest": "sha256:c862f3718d42d3fca20857a1c23d5957fc45b47675583fb6b702705970e115f5"
+    },
+    {
+     "call": 18720,
+     "deliveries": 108,
+     "time_ms": 310917,
+     "steps": 18655,
+     "game_over": false,
+     "digest": "sha256:1f1eae245e4b160c3912566f38cd114fa91e06c9b3c35b66575b895e4436e1e8"
+    },
+    {
+     "call": 18960,
+     "deliveries": 111,
+     "time_ms": 314900,
+     "steps": 18894,
+     "game_over": false,
+     "digest": "sha256:560caaa87ea83c4dba30f56d7e646ed64cfabd949126adb6d407b2a15898f5cc"
+    },
+    {
+     "call": 19200,
+     "deliveries": 111,
+     "time_ms": 318884,
+     "steps": 19133,
+     "game_over": false,
+     "digest": "sha256:d62f6497fb023615324046d60432107436a0bb25ca0165cc6d727b05f733d23f"
+    },
+    {
+     "call": 19440,
+     "deliveries": 111,
+     "time_ms": 322884,
+     "steps": 19373,
+     "game_over": false,
+     "digest": "sha256:a846a67a4edfccd8bcde62f90f14c3136b1a60088072bf2535b3e5b557ae3c82"
+    },
+    {
+     "call": 19680,
+     "deliveries": 116,
+     "time_ms": 326867,
+     "steps": 19612,
+     "game_over": false,
+     "digest": "sha256:85b956d06d1bf21cc3ea4da19ab64057cef9600e56a94915402590438fd4b9bb"
+    },
+    {
+     "call": 19920,
+     "deliveries": 123,
+     "time_ms": 330850,
+     "steps": 19851,
+     "game_over": false,
+     "digest": "sha256:a1382bdf9404da99838c18903430497081423d55f8a1b3b986a5d00aa4898a24"
+    },
+    {
+     "call": 20160,
+     "deliveries": 124,
+     "time_ms": 334834,
+     "steps": 20090,
+     "game_over": false,
+     "digest": "sha256:7772154b38a6d69130406451f20a565e1d510ab524773f09ef0ca10ba518ad1d"
+    },
+    {
+     "call": 20400,
+     "deliveries": 126,
+     "time_ms": 338817,
+     "steps": 20329,
+     "game_over": false,
+     "digest": "sha256:272e9656252f2e28508ca8b5f1bd95a2966ca2939a6bf966238aa1287269bad0"
+    },
+    {
+     "call": 20640,
+     "deliveries": 127,
+     "time_ms": 342817,
+     "steps": 20569,
+     "game_over": false,
+     "digest": "sha256:166899befee7613cb6a1ca55e528630647005cd8be4f978772d0a5da93fd46e7"
+    },
+    {
+     "call": 20880,
+     "deliveries": 127,
+     "time_ms": 346800,
+     "steps": 20808,
+     "game_over": false,
+     "digest": "sha256:f84c6a6b60bdd521251ed1832f27346d34794a786de5ac9bf37a5b22814f8c9d"
+    },
+    {
+     "call": 21120,
+     "deliveries": 130,
+     "time_ms": 350784,
+     "steps": 21047,
+     "game_over": false,
+     "digest": "sha256:d97cacdbfef43e04e84ea3af96376c28bbf6e5c872897ded694604d3ba803494"
+    },
+    {
+     "call": 21360,
+     "deliveries": 130,
+     "time_ms": 354767,
+     "steps": 21286,
+     "game_over": false,
+     "digest": "sha256:5bc99cad3fb4dd44edbc1f6db43e741afcdaf188e26716514ac4382405e166ae"
+    },
+    {
+     "call": 21367,
+     "deliveries": 130,
+     "time_ms": 354884,
+     "steps": 21293,
+     "game_over": true,
+     "digest": "sha256:f12cdbc696964cbf0affa726475fd06472029d6f59d20b21737549577affae1d"
+    }
+   ],
+   "final_state": {
+    "deliveries": 130,
+    "time_ms": 354884,
+    "steps": 21293,
+    "game_over": true,
+    "digest": "sha256:f12cdbc696964cbf0affa726475fd06472029d6f59d20b21737549577affae1d"
+   }
+  },
+  {
+   "preset": "mm-current-1",
+   "seed": 7,
+   "minutes": 8,
+   "churn": false,
+   "calls": 11405,
+   "checkpoints": [
+    {
+     "call": 240,
+     "deliveries": 0,
+     "time_ms": 3967,
+     "steps": 238,
+     "game_over": false,
+     "digest": "sha256:44619d7caedfdc07c2ca96d2621c8675e9f55241c2b6bd1b982837b23ed74544"
+    },
+    {
+     "call": 480,
+     "deliveries": 0,
+     "time_ms": 7967,
+     "steps": 478,
+     "game_over": false,
+     "digest": "sha256:3dd9aad6eb312b4861d972f1578f4f7f61e38399cbb11ce467a312dacdfa625a"
+    },
+    {
+     "call": 720,
+     "deliveries": 1,
+     "time_ms": 11967,
+     "steps": 718,
+     "game_over": false,
+     "digest": "sha256:c1c9daa3710bb6c8dc3e934ead6afc0a5ba651a3bb3f3fec4776d4e2cec56c10"
+    },
+    {
+     "call": 960,
+     "deliveries": 1,
+     "time_ms": 15967,
+     "steps": 958,
+     "game_over": false,
+     "digest": "sha256:4f15507fa9fa43f7dad6cff2e7ae25045857c1feac95fc7d820a2c53e35e4ca8"
+    },
+    {
+     "call": 1200,
+     "deliveries": 2,
+     "time_ms": 19967,
+     "steps": 1198,
+     "game_over": false,
+     "digest": "sha256:fb5aa51eeab794c26c26b414104cbdff2b9997df60bc5c2e6b6d0f3537436d9b"
+    },
+    {
+     "call": 1440,
+     "deliveries": 2,
+     "time_ms": 23950,
+     "steps": 1437,
+     "game_over": false,
+     "digest": "sha256:34639f0a2ac160fbb615637063c243367e6432f5b4e1194e5e5bd7ed3e5d1784"
+    },
+    {
+     "call": 1680,
+     "deliveries": 4,
+     "time_ms": 27950,
+     "steps": 1677,
+     "game_over": false,
+     "digest": "sha256:35be24730e171b0f044e06fd16d17b3155445839202561e97dab4573306047aa"
+    },
+    {
+     "call": 1920,
+     "deliveries": 4,
+     "time_ms": 31950,
+     "steps": 1917,
+     "game_over": false,
+     "digest": "sha256:530db88387c466b2b006a8f1c86b071e611c98ec2e75a1db7b4a4eea47473cd5"
+    },
+    {
+     "call": 2160,
+     "deliveries": 5,
+     "time_ms": 35950,
+     "steps": 2157,
+     "game_over": false,
+     "digest": "sha256:e5da7c97cd508c9de384eb34d0e7b50494552f5eeb5d8fb0f613096323148d4f"
+    },
+    {
+     "call": 2400,
+     "deliveries": 5,
+     "time_ms": 39950,
+     "steps": 2397,
+     "game_over": false,
+     "digest": "sha256:4e9dc9a28c26b828a745d2d1f69b442167edb66d07c1a07a6a2409196d2dbaa6"
+    },
+    {
+     "call": 2640,
+     "deliveries": 5,
+     "time_ms": 43934,
+     "steps": 2636,
+     "game_over": false,
+     "digest": "sha256:95902c2feed95dd158378daebbaa0745121cf87acc269df63e10dbc734e92725"
+    },
+    {
+     "call": 2880,
+     "deliveries": 6,
+     "time_ms": 47934,
+     "steps": 2876,
+     "game_over": false,
+     "digest": "sha256:c95c5b08227d203cf937784d04ca164299dbdb8983ae44386eeedb77dbc63ed9"
+    },
+    {
+     "call": 3120,
+     "deliveries": 6,
+     "time_ms": 51934,
+     "steps": 3116,
+     "game_over": false,
+     "digest": "sha256:3119accce1de99c8c83ce2830fe073ae8bbdcc036602bee7577d326dcc802998"
+    },
+    {
+     "call": 3360,
+     "deliveries": 8,
+     "time_ms": 55934,
+     "steps": 3356,
+     "game_over": false,
+     "digest": "sha256:df73c0b4f614a45088526f3d982b661f7e743b25ee62d5e63625df929e19ff39"
+    },
+    {
+     "call": 3600,
+     "deliveries": 9,
+     "time_ms": 59934,
+     "steps": 3596,
+     "game_over": false,
+     "digest": "sha256:a2e602d100d803078066c0ffed5b65d0f183759682c5c8a2ab97602fe0cdc9fa"
+    },
+    {
+     "call": 3840,
+     "deliveries": 9,
+     "time_ms": 63917,
+     "steps": 3835,
+     "game_over": false,
+     "digest": "sha256:369be1c335e1d98c1e452b1cd65ef9e65ccad15798e2dc1255f74f61b7242764"
+    },
+    {
+     "call": 4080,
+     "deliveries": 10,
+     "time_ms": 67900,
+     "steps": 4074,
+     "game_over": false,
+     "digest": "sha256:5adb80c8bb4374cbaab7120b262f19c4dcfcd47c2f86d75f01fa11d0d90cea52"
+    },
+    {
+     "call": 4320,
+     "deliveries": 11,
+     "time_ms": 71884,
+     "steps": 4313,
+     "game_over": false,
+     "digest": "sha256:0fc839f8895346fccec5583e4f97e3cca8650f8620f26852d20a7332924f5415"
+    },
+    {
+     "call": 4560,
+     "deliveries": 12,
+     "time_ms": 75867,
+     "steps": 4552,
+     "game_over": false,
+     "digest": "sha256:a8bbb1419322796fbebded001847f5e9b266c5665c3087138296931519777c70"
+    },
+    {
+     "call": 4800,
+     "deliveries": 12,
+     "time_ms": 79850,
+     "steps": 4791,
+     "game_over": false,
+     "digest": "sha256:c87e875b08c7b1cb80706d6eff51147f9d9ddc01a9f2f4ac0e89a690824c12d0"
+    },
+    {
+     "call": 5040,
+     "deliveries": 13,
+     "time_ms": 83834,
+     "steps": 5030,
+     "game_over": false,
+     "digest": "sha256:0114e04044a6e54105921ee2dc9f5372ca602db9768f8be2038d30dfca358e3c"
+    },
+    {
+     "call": 5280,
+     "deliveries": 14,
+     "time_ms": 87817,
+     "steps": 5269,
+     "game_over": false,
+     "digest": "sha256:8a3eac3f6d67f40ee62a1cd8e9a9ca752d0670eef8fb76bd9630a2e5a0f63afa"
+    },
+    {
+     "call": 5520,
+     "deliveries": 14,
+     "time_ms": 91800,
+     "steps": 5508,
+     "game_over": false,
+     "digest": "sha256:bb50818fc162c8ed77a2122c83b45eff98ff02be2aeafe2ec84e66cb369999bc"
+    },
+    {
+     "call": 5760,
+     "deliveries": 16,
+     "time_ms": 95784,
+     "steps": 5747,
+     "game_over": false,
+     "digest": "sha256:f9d701195b6070067509bb4350d910b878e7a600be830321e50d7232299649fb"
+    },
+    {
+     "call": 6000,
+     "deliveries": 16,
+     "time_ms": 99784,
+     "steps": 5987,
+     "game_over": false,
+     "digest": "sha256:95ed0b88c94a174f2d632fe749aead7b2c2054800007ffb59ede28bf21597c29"
+    },
+    {
+     "call": 6240,
+     "deliveries": 17,
+     "time_ms": 103767,
+     "steps": 6226,
+     "game_over": false,
+     "digest": "sha256:55642335471b822d3d36ec476bc1b683f323e706a6c6c7144d438a9dcafc8aac"
+    },
+    {
+     "call": 6480,
+     "deliveries": 18,
+     "time_ms": 107750,
+     "steps": 6465,
+     "game_over": false,
+     "digest": "sha256:65b0b5d664fee0ea736af43358588652b8b80e987fc9d2dd3280d25a8a54c591"
+    },
+    {
+     "call": 6720,
+     "deliveries": 18,
+     "time_ms": 111734,
+     "steps": 6704,
+     "game_over": false,
+     "digest": "sha256:4daa41192874856c032e3db87022bdccef44d52e977ba24b8a03ab09faf185f8"
+    },
+    {
+     "call": 6960,
+     "deliveries": 20,
+     "time_ms": 115717,
+     "steps": 6943,
+     "game_over": false,
+     "digest": "sha256:500a7113dbca413e3cd4f761ae7e57cc6ea10058f4bc2cc616fb1aba81fb5657"
+    },
+    {
+     "call": 7200,
+     "deliveries": 20,
+     "time_ms": 119717,
+     "steps": 7183,
+     "game_over": false,
+     "digest": "sha256:f3632bb9e2c3a8da06cf46c337399293e07ba6073658bac94341bc8457405803"
+    },
+    {
+     "call": 7440,
+     "deliveries": 21,
+     "time_ms": 123700,
+     "steps": 7422,
+     "game_over": false,
+     "digest": "sha256:9dedbb1bd6e79f64b43bfc76e2b4cd8524bf2597fefccb73cb6e31c727f8218d"
+    },
+    {
+     "call": 7680,
+     "deliveries": 21,
+     "time_ms": 127684,
+     "steps": 7661,
+     "game_over": false,
+     "digest": "sha256:12c538d94a68f55b6e6c0687520ec4bac487bd2a39302e7a1c6cd02613a95a96"
+    },
+    {
+     "call": 7920,
+     "deliveries": 22,
+     "time_ms": 131667,
+     "steps": 7900,
+     "game_over": false,
+     "digest": "sha256:fbd26b4ed4c003c3978bb8a8298b30188dbf7d35bea635ac87d4296fc1460adb"
+    },
+    {
+     "call": 8160,
+     "deliveries": 23,
+     "time_ms": 135650,
+     "steps": 8139,
+     "game_over": false,
+     "digest": "sha256:0e871789eaead139f3de3e96dc4a539f6e9e252460be1698e303b8b47c145212"
+    },
+    {
+     "call": 8400,
+     "deliveries": 24,
+     "time_ms": 139650,
+     "steps": 8379,
+     "game_over": false,
+     "digest": "sha256:b2d62ce6aa2fd2ae18295f4dd94380dac4ffa4b9bab497705066b4b2bed1ef4f"
+    },
+    {
+     "call": 8640,
+     "deliveries": 24,
+     "time_ms": 143634,
+     "steps": 8618,
+     "game_over": false,
+     "digest": "sha256:b41e5920aee14cbd2ffe46791698c7adbcf6095556c1f520550b7d17173deec4"
+    },
+    {
+     "call": 8880,
+     "deliveries": 24,
+     "time_ms": 147617,
+     "steps": 8857,
+     "game_over": false,
+     "digest": "sha256:658bf245e6e572b4536611df5b2ccc6fe0150fee2fcc0367bddbf9406bf8f3e6"
+    },
+    {
+     "call": 9120,
+     "deliveries": 25,
+     "time_ms": 151600,
+     "steps": 9096,
+     "game_over": false,
+     "digest": "sha256:17047cf18fac8e5febb7826c65b1eb6c48bf55a9fca351b4cc613510167f203c"
+    },
+    {
+     "call": 9360,
+     "deliveries": 26,
+     "time_ms": 155584,
+     "steps": 9335,
+     "game_over": false,
+     "digest": "sha256:8053731107abebdec1b358438c24dd023d55ea4c7ca9eadf78a9dc48562eeb22"
+    },
+    {
+     "call": 9600,
+     "deliveries": 26,
+     "time_ms": 159584,
+     "steps": 9575,
+     "game_over": false,
+     "digest": "sha256:47c928bebf0496c16ecd83c1563b3f2a97f99c2040e5c07dc3ebff90e5996871"
+    },
+    {
+     "call": 9840,
+     "deliveries": 28,
+     "time_ms": 163567,
+     "steps": 9814,
+     "game_over": false,
+     "digest": "sha256:05b35fcc0e270c66588d4db886a18a6a6d7eafca9501ed4be5937add0c072283"
+    },
+    {
+     "call": 10080,
+     "deliveries": 28,
+     "time_ms": 167550,
+     "steps": 10053,
+     "game_over": false,
+     "digest": "sha256:b55385e5853571756c575a9aa115cfe6eb0907f710b89195bbd7f75fb65eea04"
+    },
+    {
+     "call": 10320,
+     "deliveries": 29,
+     "time_ms": 171534,
+     "steps": 10292,
+     "game_over": false,
+     "digest": "sha256:23085c2b59a3c090d6515d25612e39768f4b619df062fee3d530e037bcf10695"
+    },
+    {
+     "call": 10560,
+     "deliveries": 29,
+     "time_ms": 175517,
+     "steps": 10531,
+     "game_over": false,
+     "digest": "sha256:08c96e3c7a353359885531851b8c9205d384a0f11027707931821aef01d9b9d7"
+    },
+    {
+     "call": 10800,
+     "deliveries": 30,
+     "time_ms": 179517,
+     "steps": 10771,
+     "game_over": false,
+     "digest": "sha256:bfda6a8c23268e13426cf870f251724b1f088d4f019b3bae60af3ae1a8e3ff44"
+    },
+    {
+     "call": 11040,
+     "deliveries": 31,
+     "time_ms": 183500,
+     "steps": 11010,
+     "game_over": false,
+     "digest": "sha256:9dd812ed7769d46639c79068915b4e2c972a911e1dc6bc3984c6b64b6c9b8c1a"
+    },
+    {
+     "call": 11280,
+     "deliveries": 32,
+     "time_ms": 187484,
+     "steps": 11249,
+     "game_over": false,
+     "digest": "sha256:6935a2c2e01ec641bdca302190c2749c86aed3d2bf4c6d4920c97a17f8390f1f"
+    },
+    {
+     "call": 11405,
+     "deliveries": 32,
+     "time_ms": 189567,
+     "steps": 11374,
+     "game_over": true,
+     "digest": "sha256:64e842db325f61eee955c4912fb4f008e6f68691a58e6398733923f5875f4dcf"
+    }
+   ],
+   "final_state": {
+    "deliveries": 32,
+    "time_ms": 189567,
+    "steps": 11374,
+    "game_over": true,
+    "digest": "sha256:64e842db325f61eee955c4912fb4f008e6f68691a58e6398733923f5875f4dcf"
+   }
+  },
+  {
+   "preset": "mm-current-6",
+   "seed": 300,
+   "minutes": 8,
+   "churn": true,
+   "calls": 13157,
+   "checkpoints": [
+    {
+     "call": 240,
+     "deliveries": 0,
+     "time_ms": 3967,
+     "steps": 238,
+     "game_over": false,
+     "digest": "sha256:b727462b52cf33d11b43ac83b295cd04f0ce6512fae805eba595c56d32a27081"
+    },
+    {
+     "call": 480,
+     "deliveries": 0,
+     "time_ms": 7967,
+     "steps": 478,
+     "game_over": false,
+     "digest": "sha256:f7ed945a0f9e8c5ee51fdd39692a0699826bf7cc0e1c2f0dcefae61ef363813e"
+    },
+    {
+     "call": 720,
+     "deliveries": 0,
+     "time_ms": 11967,
+     "steps": 718,
+     "game_over": false,
+     "digest": "sha256:fba241700c752b3a919287fc0329f2ecabbfb55f3f229f0472d55b8d80fdaa3e"
+    },
+    {
+     "call": 960,
+     "deliveries": 0,
+     "time_ms": 15917,
+     "steps": 955,
+     "game_over": false,
+     "digest": "sha256:10b1da719db115d27b2f90d19eb17380f3d82821fbcf692ea8797e41905347ae"
+    },
+    {
+     "call": 1200,
+     "deliveries": 0,
+     "time_ms": 19917,
+     "steps": 1195,
+     "game_over": false,
+     "digest": "sha256:6a99f7984f6119d536bf8a00163cd41d31e5039ee4d4c9dd1f2b5aa9ad4ea773"
+    },
+    {
+     "call": 1440,
+     "deliveries": 0,
+     "time_ms": 23917,
+     "steps": 1435,
+     "game_over": false,
+     "digest": "sha256:85986a39cd451f52173ef68a39cef1cbbf864ee78c452a4001154d7d167476ad"
+    },
+    {
+     "call": 1680,
+     "deliveries": 0,
+     "time_ms": 27917,
+     "steps": 1675,
+     "game_over": false,
+     "digest": "sha256:a119e551a5cfe2e8226275e15e1869942fe6ad56e8f35e42be421e76f256b2cd"
+    },
+    {
+     "call": 1920,
+     "deliveries": 1,
+     "time_ms": 31917,
+     "steps": 1915,
+     "game_over": false,
+     "digest": "sha256:1484e8532bd940337e7f5bb181cf7521b4d08ca71afbbf56177aee753ca05a2b"
+    },
+    {
+     "call": 2160,
+     "deliveries": 1,
+     "time_ms": 35917,
+     "steps": 2155,
+     "game_over": false,
+     "digest": "sha256:f379b84290d646e7536aac137ec5b94b2f23431b3edb6f70d43622541131bc19"
+    },
+    {
+     "call": 2400,
+     "deliveries": 1,
+     "time_ms": 39917,
+     "steps": 2395,
+     "game_over": false,
+     "digest": "sha256:cbd33746517ca72cba3d452d6a04740e27d5270756b25282ec7b6f65f5d0fea1"
+    },
+    {
+     "call": 2640,
+     "deliveries": 1,
+     "time_ms": 43867,
+     "steps": 2632,
+     "game_over": false,
+     "digest": "sha256:5f313baf34dadc7150807acd96fd30e25116c6e03d387be3419931a4f7e9e149"
+    },
+    {
+     "call": 2880,
+     "deliveries": 2,
+     "time_ms": 47834,
+     "steps": 2870,
+     "game_over": false,
+     "digest": "sha256:5bca5952f77c04b23db1658d2823daee9a61481f4d812b08dbd7887656cb7625"
+    },
+    {
+     "call": 3120,
+     "deliveries": 3,
+     "time_ms": 51834,
+     "steps": 3110,
+     "game_over": false,
+     "digest": "sha256:b97a173bc8f6176245f38febcebebb70bfc5484dd924c108e1ef501d6dd490e9"
+    },
+    {
+     "call": 3360,
+     "deliveries": 3,
+     "time_ms": 55834,
+     "steps": 3350,
+     "game_over": false,
+     "digest": "sha256:0054d43c4e1789771ff9c8bc7478cdb172e0f3384012f645c4929d1ba4f1f1bf"
+    },
+    {
+     "call": 3600,
+     "deliveries": 4,
+     "time_ms": 59834,
+     "steps": 3590,
+     "game_over": false,
+     "digest": "sha256:f83ea42f7f44c3cb797b873e443f7e1aff426875e47ddb00a50ee32d12faa13d"
+    },
+    {
+     "call": 3840,
+     "deliveries": 4,
+     "time_ms": 63834,
+     "steps": 3830,
+     "game_over": false,
+     "digest": "sha256:b77dd2abdbe88733176d2b87ed5ec0503d3099c7515ba7309cc5fbafa73d119d"
+    },
+    {
+     "call": 4080,
+     "deliveries": 7,
+     "time_ms": 67834,
+     "steps": 4070,
+     "game_over": false,
+     "digest": "sha256:ab9ae276c5362f63719b4d4c9a2c54709812668fd1930f7a8e280972555fdd0d"
+    },
+    {
+     "call": 4320,
+     "deliveries": 9,
+     "time_ms": 71800,
+     "steps": 4308,
+     "game_over": false,
+     "digest": "sha256:87b081a9992894999a4b6467285bf639618ae0b31921e02cb0e98fdd8fdd2c20"
+    },
+    {
+     "call": 4560,
+     "deliveries": 9,
+     "time_ms": 75784,
+     "steps": 4547,
+     "game_over": false,
+     "digest": "sha256:291eb6d05f20031f7bb1742bffc07f9f2425d5de99261c929ec3eef26e2ade61"
+    },
+    {
+     "call": 4800,
+     "deliveries": 9,
+     "time_ms": 79767,
+     "steps": 4786,
+     "game_over": false,
+     "digest": "sha256:a98c8e1e0f831cb4ccca978e9427d8eb81994c16ad2207eaecb0a9f5e6bac252"
+    },
+    {
+     "call": 5040,
+     "deliveries": 9,
+     "time_ms": 83750,
+     "steps": 5025,
+     "game_over": false,
+     "digest": "sha256:6456810e478726ab92f93ed686ad023111998455be910e6fa76215ad62cdd0fe"
+    },
+    {
+     "call": 5280,
+     "deliveries": 13,
+     "time_ms": 87750,
+     "steps": 5265,
+     "game_over": false,
+     "digest": "sha256:217d3329b6ce50e0f22e53d90537e2529417424ab42c0a0d8af27c956046870b"
+    },
+    {
+     "call": 5520,
+     "deliveries": 14,
+     "time_ms": 91717,
+     "steps": 5503,
+     "game_over": false,
+     "digest": "sha256:2e32ebf43c7c090ce7cdaef3d0a7d4d4ce673e7167032773ea0eef92f1e22718"
+    },
+    {
+     "call": 5760,
+     "deliveries": 15,
+     "time_ms": 95667,
+     "steps": 5740,
+     "game_over": false,
+     "digest": "sha256:b5171a538fa999528c12abb495393eb1a3abcbfe9846e7093a22d33846a81ec9"
+    },
+    {
+     "call": 6000,
+     "deliveries": 16,
+     "time_ms": 99634,
+     "steps": 5978,
+     "game_over": false,
+     "digest": "sha256:4ccfd3efe50b67a8c8402745d7f0c1d95c057ebd5a118a7e723b844539cf8130"
+    },
+    {
+     "call": 6240,
+     "deliveries": 16,
+     "time_ms": 103617,
+     "steps": 6217,
+     "game_over": false,
+     "digest": "sha256:d30ff7b4fbf25c75778af4db7194491e0cb28cd5cfbcd614d2ed0b91c1517138"
+    },
+    {
+     "call": 6480,
+     "deliveries": 16,
+     "time_ms": 107600,
+     "steps": 6456,
+     "game_over": false,
+     "digest": "sha256:8def46faf0be213d2024550bca8cd7ac4ec7921d94bf7f9d69432dc7c99d4092"
+    },
+    {
+     "call": 6720,
+     "deliveries": 16,
+     "time_ms": 111584,
+     "steps": 6695,
+     "game_over": false,
+     "digest": "sha256:c0d803d542a59a12c8403d460ff1ddb8d9ac45e80986dd24be75472c6b92f4ed"
+    },
+    {
+     "call": 6960,
+     "deliveries": 16,
+     "time_ms": 115584,
+     "steps": 6935,
+     "game_over": false,
+     "digest": "sha256:c146e2b0b8ebf1749eb0bdb26c7035f19a95921289862098d11b1c48518cd22f"
+    },
+    {
+     "call": 7200,
+     "deliveries": 17,
+     "time_ms": 119567,
+     "steps": 7174,
+     "game_over": false,
+     "digest": "sha256:153aaaad103e3df6ce6b6123db7d69fe0e0ee81c416a4125b3dcfab46ac3e18c"
+    },
+    {
+     "call": 7440,
+     "deliveries": 18,
+     "time_ms": 123517,
+     "steps": 7411,
+     "game_over": false,
+     "digest": "sha256:38b3528605bdca1c77a19e87e2cfba75eb4e5e8431f739a4627ac26aa4598fe5"
+    },
+    {
+     "call": 7680,
+     "deliveries": 18,
+     "time_ms": 127517,
+     "steps": 7651,
+     "game_over": false,
+     "digest": "sha256:0e17d6535d4bab88bab908232b1b6962a8feaa9b1dc564c9745e767c004ddf32"
+    },
+    {
+     "call": 7920,
+     "deliveries": 19,
+     "time_ms": 131500,
+     "steps": 7890,
+     "game_over": false,
+     "digest": "sha256:50c983954ed0dd932b563202450a0282d6acd802654b061844a60015dfe21096"
+    },
+    {
+     "call": 8160,
+     "deliveries": 19,
+     "time_ms": 135467,
+     "steps": 8128,
+     "game_over": false,
+     "digest": "sha256:e8b154929eaede246b1b32975b193b84391c5bc576d55b481a766917fe8724dc"
+    },
+    {
+     "call": 8400,
+     "deliveries": 23,
+     "time_ms": 139417,
+     "steps": 8365,
+     "game_over": false,
+     "digest": "sha256:f13a10cb06c017576f480c57a6b3b54a2b3b217d0251901a176778bc18725ff8"
+    },
+    {
+     "call": 8640,
+     "deliveries": 23,
+     "time_ms": 143400,
+     "steps": 8604,
+     "game_over": false,
+     "digest": "sha256:a5468c26860ae5ccfc226a3246092302b677334dc820d3ddc4affd315452d7a8"
+    },
+    {
+     "call": 8880,
+     "deliveries": 24,
+     "time_ms": 147384,
+     "steps": 8843,
+     "game_over": false,
+     "digest": "sha256:f9b666b7a8abd43c4e34ed84da38b36ea0087b798504736915bf57b442d9ab93"
+    },
+    {
+     "call": 9120,
+     "deliveries": 24,
+     "time_ms": 151350,
+     "steps": 9081,
+     "game_over": false,
+     "digest": "sha256:fcbeee12194aa79f5d883e8316734450aabc90f5c14b19d703b473301f60f15e"
+    },
+    {
+     "call": 9360,
+     "deliveries": 24,
+     "time_ms": 155334,
+     "steps": 9320,
+     "game_over": false,
+     "digest": "sha256:f557d088daa9734639a4c30795d3575df11d0368dff705bfee2de23f1866baee"
+    },
+    {
+     "call": 9600,
+     "deliveries": 29,
+     "time_ms": 159317,
+     "steps": 9559,
+     "game_over": false,
+     "digest": "sha256:7a355da7214c0fbc9ea838103aead3c5193ed34273d05c986dc1917af494757d"
+    },
+    {
+     "call": 9840,
+     "deliveries": 29,
+     "time_ms": 163300,
+     "steps": 9798,
+     "game_over": false,
+     "digest": "sha256:9fa9e35c7285be741b7c80f6b010810045f76fff79442bf1f2fb1c3ab8a98fb0"
+    },
+    {
+     "call": 10080,
+     "deliveries": 29,
+     "time_ms": 167300,
+     "steps": 10038,
+     "game_over": false,
+     "digest": "sha256:3f9f1b06f332997e7a667b58161af0893c5ee2db2a0229e0ccae3ce4f672e7a1"
+    },
+    {
+     "call": 10320,
+     "deliveries": 31,
+     "time_ms": 171284,
+     "steps": 10277,
+     "game_over": false,
+     "digest": "sha256:c7b89e251834a2998b150c627fe52f9eba3c94e70cccb70ef1742cdcafafc2fe"
+    },
+    {
+     "call": 10560,
+     "deliveries": 32,
+     "time_ms": 175234,
+     "steps": 10514,
+     "game_over": false,
+     "digest": "sha256:9fc5bac1fd1cd456137a307228c1e209ca212911b3d9ca68c9de6611b3170782"
+    },
+    {
+     "call": 10800,
+     "deliveries": 32,
+     "time_ms": 179184,
+     "steps": 10751,
+     "game_over": false,
+     "digest": "sha256:61681bb9540dd33c9ef4991f8742dafba871dee76b65fbbda14ba93fe37ec3ae"
+    },
+    {
+     "call": 11040,
+     "deliveries": 35,
+     "time_ms": 183184,
+     "steps": 10991,
+     "game_over": false,
+     "digest": "sha256:e57eb2b8338bbc3a62151c306f88482d30445dacb99f7a3a80935e05c0759ccc"
+    },
+    {
+     "call": 11280,
+     "deliveries": 35,
+     "time_ms": 187167,
+     "steps": 11230,
+     "game_over": false,
+     "digest": "sha256:f5fd69a3a66a1edfc2cba9fc1730e071277d9c0131db48433c51174ecd1f7ccb"
+    },
+    {
+     "call": 11520,
+     "deliveries": 36,
+     "time_ms": 191150,
+     "steps": 11469,
+     "game_over": false,
+     "digest": "sha256:56e7788441bd2207849a1c028bf95820f2230c68beee44522904ebf2a566ba74"
+    },
+    {
+     "call": 11760,
+     "deliveries": 36,
+     "time_ms": 195134,
+     "steps": 11708,
+     "game_over": false,
+     "digest": "sha256:02045d11f4cfcc98e77ab872e3fdeab6ed251b979cba397d39f532d6e6fe0197"
+    },
+    {
+     "call": 12000,
+     "deliveries": 39,
+     "time_ms": 199134,
+     "steps": 11948,
+     "game_over": false,
+     "digest": "sha256:c04ff0e6e46fa8d2b329cd9050dc2e7c56d135cb64ad49a64b3ab989d4cf2a43"
+    },
+    {
+     "call": 12240,
+     "deliveries": 40,
+     "time_ms": 203084,
+     "steps": 12185,
+     "game_over": false,
+     "digest": "sha256:ad02dbdd1d18da7b622b9e6581a81c21489fcc37ebb967214bd310a2f9fbcdc6"
+    },
+    {
+     "call": 12480,
+     "deliveries": 41,
+     "time_ms": 207067,
+     "steps": 12424,
+     "game_over": false,
+     "digest": "sha256:f47af66b1f68728638b94e88710f293692564c02034cabb419bd68fe3515e136"
+    },
+    {
+     "call": 12720,
+     "deliveries": 42,
+     "time_ms": 211050,
+     "steps": 12663,
+     "game_over": false,
+     "digest": "sha256:47078c0a7746e17d8567cd94f9208709ea926087afad980413f6d42d24fa1f39"
+    },
+    {
+     "call": 12960,
+     "deliveries": 42,
+     "time_ms": 215034,
+     "steps": 12902,
+     "game_over": false,
+     "digest": "sha256:a89d3a538ab587f05c0a3f6d8f36a36d8adb66754cea96845b1f486778fc6eb6"
+    },
+    {
+     "call": 13157,
+     "deliveries": 45,
+     "time_ms": 218317,
+     "steps": 13099,
+     "game_over": true,
+     "digest": "sha256:0eee2da10b8375bc0b1653aaef72d997a9402405fcf2de9dc24162523decf0cf"
+    }
+   ],
+   "final_state": {
+    "deliveries": 45,
+    "time_ms": 218317,
+    "steps": 13099,
+    "game_over": true,
+    "digest": "sha256:0eee2da10b8375bc0b1653aaef72d997a9402405fcf2de9dc24162523decf0cf"
+   }
+  },
+  {
+   "preset": "mm-current-1",
+   "seed": 7,
+   "minutes": 8,
+   "churn": true,
+   "calls": 28868,
+   "checkpoints": [
+    {
+     "call": 240,
+     "deliveries": 0,
+     "time_ms": 3967,
+     "steps": 238,
+     "game_over": false,
+     "digest": "sha256:44619d7caedfdc07c2ca96d2621c8675e9f55241c2b6bd1b982837b23ed74544"
+    },
+    {
+     "call": 480,
+     "deliveries": 0,
+     "time_ms": 7967,
+     "steps": 478,
+     "game_over": false,
+     "digest": "sha256:3dd9aad6eb312b4861d972f1578f4f7f61e38399cbb11ce467a312dacdfa625a"
+    },
+    {
+     "call": 720,
+     "deliveries": 1,
+     "time_ms": 11967,
+     "steps": 718,
+     "game_over": false,
+     "digest": "sha256:c1c9daa3710bb6c8dc3e934ead6afc0a5ba651a3bb3f3fec4776d4e2cec56c10"
+    },
+    {
+     "call": 960,
+     "deliveries": 1,
+     "time_ms": 15950,
+     "steps": 957,
+     "game_over": false,
+     "digest": "sha256:76730fbc2b9c871395e53f4a4cc9b347056db35a364e7512d8b0728210997631"
+    },
+    {
+     "call": 1200,
+     "deliveries": 2,
+     "time_ms": 19950,
+     "steps": 1197,
+     "game_over": false,
+     "digest": "sha256:5600d09cc2e9394cf7eac313ce533824f6ddd7e23e17bf4d5c7f5fa52c7ff269"
+    },
+    {
+     "call": 1440,
+     "deliveries": 2,
+     "time_ms": 23934,
+     "steps": 1436,
+     "game_over": false,
+     "digest": "sha256:e9f4a40fab2f09c8ff697c42f91f10627d1fb56cc795cfacebb0165baad8e961"
+    },
+    {
+     "call": 1680,
+     "deliveries": 4,
+     "time_ms": 27934,
+     "steps": 1676,
+     "game_over": false,
+     "digest": "sha256:7e7d9b3d4bab2e81ece54b4b32ca942b8003ab3cef01bc8f674613c07d6b8ef1"
+    },
+    {
+     "call": 1920,
+     "deliveries": 4,
+     "time_ms": 31934,
+     "steps": 1916,
+     "game_over": false,
+     "digest": "sha256:a2df84727e710671d32693722f0620a0d96cc44a0e1dfe9ba712f6a86bd53dd3"
+    },
+    {
+     "call": 2160,
+     "deliveries": 5,
+     "time_ms": 35934,
+     "steps": 2156,
+     "game_over": false,
+     "digest": "sha256:7769a113cd5c327f69f9dd09f1602848d385c6ecb4e3e62f7a0db64beafee3a5"
+    },
+    {
+     "call": 2400,
+     "deliveries": 5,
+     "time_ms": 39934,
+     "steps": 2396,
+     "game_over": false,
+     "digest": "sha256:afc1fcbf1c3deed0e951734e8835cd3ea96f88cc418336aee7b458c316cd10f3"
+    },
+    {
+     "call": 2640,
+     "deliveries": 5,
+     "time_ms": 43917,
+     "steps": 2635,
+     "game_over": false,
+     "digest": "sha256:2ebf9ade2f5b050f15f20e4a96d68ba9c75c6a4d1f4694584b56b08ee0054343"
+    },
+    {
+     "call": 2880,
+     "deliveries": 6,
+     "time_ms": 47900,
+     "steps": 2874,
+     "game_over": false,
+     "digest": "sha256:07af5f2795e257ccc60144c8b3426e71fbcc7fe08c2fad8b19134da239e4364a"
+    },
+    {
+     "call": 3120,
+     "deliveries": 6,
+     "time_ms": 51900,
+     "steps": 3114,
+     "game_over": false,
+     "digest": "sha256:fe532118748e1a6f8099171fdef3925bc89c0a2995d8dc1d851e3b34afa16cc4"
+    },
+    {
+     "call": 3360,
+     "deliveries": 8,
+     "time_ms": 55900,
+     "steps": 3354,
+     "game_over": false,
+     "digest": "sha256:b3bacdfdaa49aa080ab25c3e96d68c1d1041fee9a4554618a3f90de521c1d768"
+    },
+    {
+     "call": 3600,
+     "deliveries": 9,
+     "time_ms": 59900,
+     "steps": 3594,
+     "game_over": false,
+     "digest": "sha256:9672158edff575a838a039ba16770d0c530fb7255cd37bdde8b07f7c8ec1e760"
+    },
+    {
+     "call": 3840,
+     "deliveries": 9,
+     "time_ms": 63884,
+     "steps": 3833,
+     "game_over": false,
+     "digest": "sha256:fd2e1b8944d313ff4e03611e0bf4ec9f261d60fc36bba60030a9b309bff8f695"
+    },
+    {
+     "call": 4080,
+     "deliveries": 10,
+     "time_ms": 67867,
+     "steps": 4072,
+     "game_over": false,
+     "digest": "sha256:7ad47dbec88d052d2a46965af4b5c8d384532e69de20cb39854746df0059562e"
+    },
+    {
+     "call": 4320,
+     "deliveries": 11,
+     "time_ms": 71850,
+     "steps": 4311,
+     "game_over": false,
+     "digest": "sha256:db20b8ee2be3e3030c67bd848c60c298be980a924ef8a4461dbdcb383494182c"
+    },
+    {
+     "call": 4560,
+     "deliveries": 12,
+     "time_ms": 75817,
+     "steps": 4549,
+     "game_over": false,
+     "digest": "sha256:986c6b3c3c8cad6e42346d9228f2fdd2c909cf4d615fccb9d567a96c978f0af8"
+    },
+    {
+     "call": 4800,
+     "deliveries": 12,
+     "time_ms": 79800,
+     "steps": 4788,
+     "game_over": false,
+     "digest": "sha256:c313a47ce9bd89b3dba30708f4f3cc670dc026bc341ebe1f23d856640660e650"
+    },
+    {
+     "call": 5040,
+     "deliveries": 13,
+     "time_ms": 83784,
+     "steps": 5027,
+     "game_over": false,
+     "digest": "sha256:4481f1c38df62ae7d036ffa64edae35b7cbacb34fb0c759dbfd3d1fd3b3c2f34"
+    },
+    {
+     "call": 5280,
+     "deliveries": 14,
+     "time_ms": 87767,
+     "steps": 5266,
+     "game_over": false,
+     "digest": "sha256:c4e99225e9c827602520e5ff7734024498d3e2f05d366db64c08a5f3ec91ad98"
+    },
+    {
+     "call": 5520,
+     "deliveries": 14,
+     "time_ms": 91750,
+     "steps": 5505,
+     "game_over": false,
+     "digest": "sha256:31c91848aa4f351d3e80948dc21bec102af0415be34208986f469a56e4f74702"
+    },
+    {
+     "call": 5760,
+     "deliveries": 16,
+     "time_ms": 95734,
+     "steps": 5744,
+     "game_over": false,
+     "digest": "sha256:9b1f9ad2b60e0e03385df35e57cb6039f43f328a795229210142459a550981a3"
+    },
+    {
+     "call": 6000,
+     "deliveries": 16,
+     "time_ms": 99734,
+     "steps": 5984,
+     "game_over": false,
+     "digest": "sha256:b216455cef4c540cddf7a2dd8a1ba4b3e661755b3cbbb537b859164d2d0fd413"
+    },
+    {
+     "call": 6240,
+     "deliveries": 17,
+     "time_ms": 103700,
+     "steps": 6222,
+     "game_over": false,
+     "digest": "sha256:51cc5aadf678eb4bf45243f5874eb42034018fa9c5c1a51539413706ea42ca75"
+    },
+    {
+     "call": 6480,
+     "deliveries": 18,
+     "time_ms": 107700,
+     "steps": 6462,
+     "game_over": false,
+     "digest": "sha256:8aed927a595a12c9b6b284d1ca6c88e6b5bf6a9b8fe3fe5d59da3672eb1650aa"
+    },
+    {
+     "call": 6720,
+     "deliveries": 18,
+     "time_ms": 111700,
+     "steps": 6702,
+     "game_over": false,
+     "digest": "sha256:e8ec8e1736d5f21473a0b4aa94bbf90bd1fbde768ab72d98d74d4cea795abce1"
+    },
+    {
+     "call": 6960,
+     "deliveries": 18,
+     "time_ms": 115700,
+     "steps": 6942,
+     "game_over": false,
+     "digest": "sha256:45156cf381da904b4fa1bdcdbe87ec8ca02222b2fdbe7b9af64a590287627367"
+    },
+    {
+     "call": 7200,
+     "deliveries": 21,
+     "time_ms": 119700,
+     "steps": 7182,
+     "game_over": false,
+     "digest": "sha256:d26a26130819234175a531c97b585d11b94b004d914f9d49522bfe9271345113"
+    },
+    {
+     "call": 7440,
+     "deliveries": 23,
+     "time_ms": 123684,
+     "steps": 7421,
+     "game_over": false,
+     "digest": "sha256:55902fa46050449439c325fb5be77913313e86fd802feaf6347decb1b623fc3e"
+    },
+    {
+     "call": 7680,
+     "deliveries": 25,
+     "time_ms": 127684,
+     "steps": 7661,
+     "game_over": false,
+     "digest": "sha256:9b8ef857eb74d0dd8426239c71d33aa01a16bebec855038f320873ee4b4816d6"
+    },
+    {
+     "call": 7920,
+     "deliveries": 25,
+     "time_ms": 131667,
+     "steps": 7900,
+     "game_over": false,
+     "digest": "sha256:9bd2a346aafbbad413c1a3eb2bc632a7496cd3481b5041d81bd4c51f69a4388d"
+    },
+    {
+     "call": 8160,
+     "deliveries": 26,
+     "time_ms": 135667,
+     "steps": 8140,
+     "game_over": false,
+     "digest": "sha256:fe756198c44eb76a423b2ed68bdb984a23eede7fa8862a6aac30aa7ac21ebea6"
+    },
+    {
+     "call": 8400,
+     "deliveries": 26,
+     "time_ms": 139667,
+     "steps": 8380,
+     "game_over": false,
+     "digest": "sha256:a02b0279d1565b5a824b419a27b93f6c0c0cb953066ffc6d8e002dfe0d8e2458"
+    },
+    {
+     "call": 8640,
+     "deliveries": 26,
+     "time_ms": 143650,
+     "steps": 8619,
+     "game_over": false,
+     "digest": "sha256:b6ca628a2b8034f48379093053eb6778285da6d3eab989aa6a9978ee0ff8a753"
+    },
+    {
+     "call": 8880,
+     "deliveries": 28,
+     "time_ms": 147650,
+     "steps": 8859,
+     "game_over": false,
+     "digest": "sha256:3afdbdfd076d28222e137b4656a7d0e381240f49cd92f1c72c0b44327bccaf9a"
+    },
+    {
+     "call": 9120,
+     "deliveries": 31,
+     "time_ms": 151650,
+     "steps": 9099,
+     "game_over": false,
+     "digest": "sha256:825b102d67e68dfb8b572c736185853a8a5307514bc45bd806a4cdf49caa2273"
+    },
+    {
+     "call": 9360,
+     "deliveries": 31,
+     "time_ms": 155650,
+     "steps": 9339,
+     "game_over": false,
+     "digest": "sha256:4d11068a54dccccdac14ff5e8e289aa1f06b40f11499900ebac36ff3fe3802f8"
+    },
+    {
+     "call": 9600,
+     "deliveries": 32,
+     "time_ms": 159650,
+     "steps": 9579,
+     "game_over": false,
+     "digest": "sha256:f2f1c43f973b9d17d74e47ff5ffff78f015181b27f55714a69d28afb3410c5f4"
+    },
+    {
+     "call": 9840,
+     "deliveries": 34,
+     "time_ms": 163617,
+     "steps": 9817,
+     "game_over": false,
+     "digest": "sha256:ca88bb892fd308b2bab173ef024fa926a6db632960022f9c4288c6adfcc3ec61"
+    },
+    {
+     "call": 10080,
+     "deliveries": 34,
+     "time_ms": 167617,
+     "steps": 10057,
+     "game_over": false,
+     "digest": "sha256:5e9fde6407593b101dbf797aefddcd45f9e4d1c4a9a93ab1b3d3f81f225ef47e"
+    },
+    {
+     "call": 10320,
+     "deliveries": 34,
+     "time_ms": 171617,
+     "steps": 10297,
+     "game_over": false,
+     "digest": "sha256:bee3555088f2c0f2a3dcae734fececf8c1038c2de740f76f8d8125af3700f135"
+    },
+    {
+     "call": 10560,
+     "deliveries": 34,
+     "time_ms": 175617,
+     "steps": 10537,
+     "game_over": false,
+     "digest": "sha256:faadbe25c3e64500d8ea54195bb0b6e8ae418a2024b3ba839e6981d3af28b839"
+    },
+    {
+     "call": 10800,
+     "deliveries": 37,
+     "time_ms": 179617,
+     "steps": 10777,
+     "game_over": false,
+     "digest": "sha256:1c691a12d09fd04c69ca2c2841b1589e3ca1da97b2810659e04270d8fb22f8b2"
+    },
+    {
+     "call": 11040,
+     "deliveries": 38,
+     "time_ms": 183600,
+     "steps": 11016,
+     "game_over": false,
+     "digest": "sha256:b02a2d1e47ac2f788dfc73139a6ff8820fd9f178f23ac8817a19f7fdc16635e6"
+    },
+    {
+     "call": 11280,
+     "deliveries": 39,
+     "time_ms": 187600,
+     "steps": 11256,
+     "game_over": false,
+     "digest": "sha256:1c459ee82a72501fa9ec806077d5b668aaf097102311bbd93c7ef1a20b6e26af"
+    },
+    {
+     "call": 11520,
+     "deliveries": 39,
+     "time_ms": 191584,
+     "steps": 11495,
+     "game_over": false,
+     "digest": "sha256:21ffbf32285968378006c9928be677df10e59da3880eb48959c0ef18e6584852"
+    },
+    {
+     "call": 11760,
+     "deliveries": 40,
+     "time_ms": 195567,
+     "steps": 11734,
+     "game_over": false,
+     "digest": "sha256:b43fe29eac74b407147ae0f49940bf6c71f1e0fac54f4f507d0952fd77f06721"
+    },
+    {
+     "call": 12000,
+     "deliveries": 40,
+     "time_ms": 199550,
+     "steps": 11973,
+     "game_over": false,
+     "digest": "sha256:929b99b0e15bead6614307f239d58f69dd157a276e4b8117e3c35a7c1f3eba98"
+    },
+    {
+     "call": 12240,
+     "deliveries": 40,
+     "time_ms": 203534,
+     "steps": 12212,
+     "game_over": false,
+     "digest": "sha256:52dcc054c79557a6e7eafab2637473c2b621ef87f379e66048a6af8b374c64fc"
+    },
+    {
+     "call": 12480,
+     "deliveries": 41,
+     "time_ms": 207500,
+     "steps": 12450,
+     "game_over": false,
+     "digest": "sha256:0b4592742fd5c08092ff6a6437a90f6697c8c3362e1525197857598d3f86601c"
+    },
+    {
+     "call": 12720,
+     "deliveries": 45,
+     "time_ms": 211500,
+     "steps": 12690,
+     "game_over": false,
+     "digest": "sha256:8e98958597c6a3080a0a5d82c5b04fecc7dd9e26e0d59265ea2c6f8df6af733e"
+    },
+    {
+     "call": 12960,
+     "deliveries": 46,
+     "time_ms": 215484,
+     "steps": 12929,
+     "game_over": false,
+     "digest": "sha256:58f5929419959b60a8d3f485a0bee56d18597955265e901e67ec77fd86b2a0af"
+    },
+    {
+     "call": 13200,
+     "deliveries": 48,
+     "time_ms": 219484,
+     "steps": 13169,
+     "game_over": false,
+     "digest": "sha256:f0032258f7c3b404140c52e671558ba8cd083260f385111d7f6d11dd43371432"
+    },
+    {
+     "call": 13440,
+     "deliveries": 48,
+     "time_ms": 223467,
+     "steps": 13408,
+     "game_over": false,
+     "digest": "sha256:d0448f032a20dc62df743be41b094cf2e1c13af2f777c65ed1973b9e805ece6b"
+    },
+    {
+     "call": 13680,
+     "deliveries": 48,
+     "time_ms": 227467,
+     "steps": 13648,
+     "game_over": false,
+     "digest": "sha256:6f6932861d0acbc7fbd1da1f1a97d382e7330cd3bbba2a41220ab6d9dc8e2633"
+    },
+    {
+     "call": 13920,
+     "deliveries": 48,
+     "time_ms": 231467,
+     "steps": 13888,
+     "game_over": false,
+     "digest": "sha256:1ed00a0679af9ab0187d6886ae6a5b0c3cf049bd934ce57ce7883ff381d79d52"
+    },
+    {
+     "call": 14160,
+     "deliveries": 49,
+     "time_ms": 235450,
+     "steps": 14127,
+     "game_over": false,
+     "digest": "sha256:4defac0e6d6756606525f9fa9bfeb54062327f3ca3d0275df8205cc839f9d04d"
+    },
+    {
+     "call": 14400,
+     "deliveries": 52,
+     "time_ms": 239450,
+     "steps": 14367,
+     "game_over": false,
+     "digest": "sha256:caf504ffc69e814a6f084ad7d743a681e941f73c67532243a05697b8bb997fe6"
+    },
+    {
+     "call": 14640,
+     "deliveries": 54,
+     "time_ms": 243434,
+     "steps": 14606,
+     "game_over": false,
+     "digest": "sha256:d515689e07afdf238ce6149a3b2bc95ef6074e5f5adc12eb4f2a987f0ea6379a"
+    },
+    {
+     "call": 14880,
+     "deliveries": 54,
+     "time_ms": 247384,
+     "steps": 14843,
+     "game_over": false,
+     "digest": "sha256:b9ea16db1960c2577eb664a8ec44a5092bd8e5e4d70500bf0f9f4d77fbfe9719"
+    },
+    {
+     "call": 15120,
+     "deliveries": 56,
+     "time_ms": 251384,
+     "steps": 15083,
+     "game_over": false,
+     "digest": "sha256:7997274dfd5baf86e691a666faf8443516a58af8f10a11644c260924b43590ae"
+    },
+    {
+     "call": 15360,
+     "deliveries": 56,
+     "time_ms": 255384,
+     "steps": 15323,
+     "game_over": false,
+     "digest": "sha256:da5b8ddd1125017c16050f923c87bd1b1eafc9fe9172736764c704ccd5ac1479"
+    },
+    {
+     "call": 15600,
+     "deliveries": 56,
+     "time_ms": 259384,
+     "steps": 15563,
+     "game_over": false,
+     "digest": "sha256:343dfc24e2ed70bfc8048d2a92756a036cf5fec1d0f15be3fb36a5a334e70d9f"
+    },
+    {
+     "call": 15840,
+     "deliveries": 56,
+     "time_ms": 263367,
+     "steps": 15802,
+     "game_over": false,
+     "digest": "sha256:78db5a3163330c29196112fa46ccd1aeebbdc26d03800dfb3a3166b6bfcd7ce3"
+    },
+    {
+     "call": 16080,
+     "deliveries": 61,
+     "time_ms": 267367,
+     "steps": 16042,
+     "game_over": false,
+     "digest": "sha256:4c28cd9bc94e69cb19dcfb6b1f03325ce0b523ec67efa34e30afe8f23377a154"
+    },
+    {
+     "call": 16320,
+     "deliveries": 61,
+     "time_ms": 271367,
+     "steps": 16282,
+     "game_over": false,
+     "digest": "sha256:806fd1d4c2e4b4974ad1f66f30d9b5b7338cf80a639dfab52b0eaf42a53ece10"
+    },
+    {
+     "call": 16560,
+     "deliveries": 62,
+     "time_ms": 275350,
+     "steps": 16521,
+     "game_over": false,
+     "digest": "sha256:10e1fd7ee8521133fc1dc621a534da122285a5558b6857a6aeeb7ce3d613ba2d"
+    },
+    {
+     "call": 16800,
+     "deliveries": 63,
+     "time_ms": 279350,
+     "steps": 16761,
+     "game_over": false,
+     "digest": "sha256:eda19eba13a0a18172e808c0dfe3ebde1bbae3e81106a26f060d42b430e8c18e"
+    },
+    {
+     "call": 17040,
+     "deliveries": 66,
+     "time_ms": 283334,
+     "steps": 17000,
+     "game_over": false,
+     "digest": "sha256:1c725ec00708feb631711ba591a0360dd476a8357985d216053251eb7c1b2137"
+    },
+    {
+     "call": 17280,
+     "deliveries": 66,
+     "time_ms": 287317,
+     "steps": 17239,
+     "game_over": false,
+     "digest": "sha256:59607d36c25277ca4f48a67292f3ce0f805208fd7b15527415ae3c954a264768"
+    },
+    {
+     "call": 17520,
+     "deliveries": 66,
+     "time_ms": 291284,
+     "steps": 17477,
+     "game_over": false,
+     "digest": "sha256:ff1021ee3a412c440efd46af0f1e9c0ae7eb3c779e1f50d356e883c00e3501c5"
+    },
+    {
+     "call": 17760,
+     "deliveries": 66,
+     "time_ms": 295284,
+     "steps": 17717,
+     "game_over": false,
+     "digest": "sha256:9bb5e84855db662cde6c1875bc2f9b5af7378af99269acd7252d9404e06f58e7"
+    },
+    {
+     "call": 18000,
+     "deliveries": 69,
+     "time_ms": 299284,
+     "steps": 17957,
+     "game_over": false,
+     "digest": "sha256:0dfccc9a1e2508fc603d3c0af230b00014d9a0810c98971932ee678eab989921"
+    },
+    {
+     "call": 18240,
+     "deliveries": 72,
+     "time_ms": 303267,
+     "steps": 18196,
+     "game_over": false,
+     "digest": "sha256:d95dee95d151a2466a65393366421595dbbacba07a42e0302b329087d9d95f9d"
+    },
+    {
+     "call": 18480,
+     "deliveries": 72,
+     "time_ms": 307250,
+     "steps": 18435,
+     "game_over": false,
+     "digest": "sha256:4546bcc9748eeaae2536af50c89ba0b5ccc3012db381a9a910776f2ffa80d5cb"
+    },
+    {
+     "call": 18720,
+     "deliveries": 72,
+     "time_ms": 311250,
+     "steps": 18675,
+     "game_over": false,
+     "digest": "sha256:94c6971865dcd44131696ca43bd81824169d2ca1f9df31c308a2b42d8c87cc7d"
+    },
+    {
+     "call": 18960,
+     "deliveries": 76,
+     "time_ms": 315250,
+     "steps": 18915,
+     "game_over": false,
+     "digest": "sha256:70c94f3219c1e1ed1a5c3c7ba4b845691c21c48efc56bfa5ba720557c72e6424"
+    },
+    {
+     "call": 19200,
+     "deliveries": 76,
+     "time_ms": 319250,
+     "steps": 19155,
+     "game_over": false,
+     "digest": "sha256:5cf5f81d455d392693a0be7db69789fe50282c55e030627a046a54cd2d5a325c"
+    },
+    {
+     "call": 19440,
+     "deliveries": 76,
+     "time_ms": 323234,
+     "steps": 19394,
+     "game_over": false,
+     "digest": "sha256:bcec7fa67f6edc714e59d1fc8e7d2900fb48b651b608c378dfa6dbf364764149"
+    },
+    {
+     "call": 19680,
+     "deliveries": 76,
+     "time_ms": 327234,
+     "steps": 19634,
+     "game_over": false,
+     "digest": "sha256:18bc78a5d6d0da2f0614fdd333b28b1036375ba85cc90e7eec2ee94b2b9ffbf6"
+    },
+    {
+     "call": 19920,
+     "deliveries": 80,
+     "time_ms": 331234,
+     "steps": 19874,
+     "game_over": false,
+     "digest": "sha256:284140a739b650595b860b68b3a70434ea17eadfb340dd63758e642d10c6ad24"
+    },
+    {
+     "call": 20160,
+     "deliveries": 82,
+     "time_ms": 335217,
+     "steps": 20113,
+     "game_over": false,
+     "digest": "sha256:38117ab5032c291f4f41229c82321ae47394792d00cb657cfab37418738bf209"
+    },
+    {
+     "call": 20400,
+     "deliveries": 82,
+     "time_ms": 339217,
+     "steps": 20353,
+     "game_over": false,
+     "digest": "sha256:d91ca7a3d4a61a4de38a67cfd8679cebd5d03f4d5eb4f28f7e416687453abba2"
+    },
+    {
+     "call": 20640,
+     "deliveries": 82,
+     "time_ms": 343200,
+     "steps": 20592,
+     "game_over": false,
+     "digest": "sha256:87392d99e5c7a6413204fd48c18368cb489fec030a4485f586d1808db1ede064"
+    },
+    {
+     "call": 20880,
+     "deliveries": 85,
+     "time_ms": 347167,
+     "steps": 20830,
+     "game_over": false,
+     "digest": "sha256:a44eaf5a4143feaf5acc0ca93382983bcb8dd674e61ed6c9f9a9cf68e06b0897"
+    },
+    {
+     "call": 21120,
+     "deliveries": 85,
+     "time_ms": 351167,
+     "steps": 21070,
+     "game_over": false,
+     "digest": "sha256:3f4e97a12f03d8dfa0f7ed8c320c8d1c60695b64bc7ca7e2cac2c04ae4d6ed23"
+    },
+    {
+     "call": 21360,
+     "deliveries": 85,
+     "time_ms": 355167,
+     "steps": 21310,
+     "game_over": false,
+     "digest": "sha256:18b5832d0e739841ce1cd40a9586941892bb25dc7ec94c4f83c0453332e9e79d"
+    },
+    {
+     "call": 21600,
+     "deliveries": 85,
+     "time_ms": 359167,
+     "steps": 21550,
+     "game_over": false,
+     "digest": "sha256:fe199d15c2fe8f8fa828397fdbce3b528a083c676194c4bbb6fecc0ca90c8afc"
+    },
+    {
+     "call": 21840,
+     "deliveries": 88,
+     "time_ms": 363150,
+     "steps": 21789,
+     "game_over": false,
+     "digest": "sha256:5ee237826015b1fd59f09f07ac1c8375ea6efa00aff1a3b13ba91ddb0443031b"
+    },
+    {
+     "call": 22080,
+     "deliveries": 90,
+     "time_ms": 367100,
+     "steps": 22026,
+     "game_over": false,
+     "digest": "sha256:17aa65615b2c1a9c899c9250bb525fb2404cc0d20349b093e2a5446972112f9e"
+    },
+    {
+     "call": 22320,
+     "deliveries": 91,
+     "time_ms": 371100,
+     "steps": 22266,
+     "game_over": false,
+     "digest": "sha256:5674d713a1ed5cf3a5f2047b3bd332b0e30e7a8af00cc5463ed5716a3dda42bb"
+    },
+    {
+     "call": 22560,
+     "deliveries": 91,
+     "time_ms": 375100,
+     "steps": 22506,
+     "game_over": false,
+     "digest": "sha256:e35e72f0b11026781154e28764a47be25d9500030d3bc2d54d03cede1a2e89ed"
+    },
+    {
+     "call": 22800,
+     "deliveries": 94,
+     "time_ms": 379100,
+     "steps": 22746,
+     "game_over": false,
+     "digest": "sha256:beea0711555e23b675f6110179b63c0ec39c6aa0b1ea5974a7f2a947232b8417"
+    },
+    {
+     "call": 23040,
+     "deliveries": 94,
+     "time_ms": 383067,
+     "steps": 22984,
+     "game_over": false,
+     "digest": "sha256:790904277fb21f0ffc95986e26de8884668b3f06f48bfc78e612344dd024588b"
+    },
+    {
+     "call": 23280,
+     "deliveries": 94,
+     "time_ms": 387034,
+     "steps": 23222,
+     "game_over": false,
+     "digest": "sha256:b2fbbf7111e5b22d79f51d707faf5c46a2f9eec1e0b2f8c55f2c2d8ccda8bfb6"
+    },
+    {
+     "call": 23520,
+     "deliveries": 94,
+     "time_ms": 391017,
+     "steps": 23461,
+     "game_over": false,
+     "digest": "sha256:f5c9d33561aa2762e1ce8cd5a73c93b52372e22acb8cd6e236425074076ef04e"
+    },
+    {
+     "call": 23760,
+     "deliveries": 99,
+     "time_ms": 395017,
+     "steps": 23701,
+     "game_over": false,
+     "digest": "sha256:9b35a37e072ee809e7f173730a5811263e9185e6030909df2469e669a14f0005"
+    },
+    {
+     "call": 24000,
+     "deliveries": 100,
+     "time_ms": 399017,
+     "steps": 23941,
+     "game_over": false,
+     "digest": "sha256:d181860751c9060299bbed0f361e48f9df71c6d8babaee0e3dfe7d9bd6a6b897"
+    },
+    {
+     "call": 24240,
+     "deliveries": 100,
+     "time_ms": 403000,
+     "steps": 24180,
+     "game_over": false,
+     "digest": "sha256:dd35112b91b7b44d23c4e55364ddc3f97f648ce29d7ad7d091e2610efa9f761e"
+    },
+    {
+     "call": 24480,
+     "deliveries": 102,
+     "time_ms": 407000,
+     "steps": 24420,
+     "game_over": false,
+     "digest": "sha256:df33a3fe00c35edbe4478e705cb468cf4db89d751c3c3efaccfa808361722058"
+    },
+    {
+     "call": 24720,
+     "deliveries": 104,
+     "time_ms": 411000,
+     "steps": 24660,
+     "game_over": false,
+     "digest": "sha256:adc1e4d4a39eec0185d87e21cddc4cfc63dd75a26d619a95d8525e6de2e6c954"
+    },
+    {
+     "call": 24960,
+     "deliveries": 104,
+     "time_ms": 415000,
+     "steps": 24900,
+     "game_over": false,
+     "digest": "sha256:7a7e0316c479449c031e44684d63a6bdc6c359779c5fa241ffe61a131a5f3f3e"
+    },
+    {
+     "call": 25200,
+     "deliveries": 106,
+     "time_ms": 419000,
+     "steps": 25140,
+     "game_over": false,
+     "digest": "sha256:91e2a81b3a5e019ab01ebae5e956f15ec75eee2dd2d8573c6e0f38c5d5941e39"
+    },
+    {
+     "call": 25440,
+     "deliveries": 107,
+     "time_ms": 422967,
+     "steps": 25378,
+     "game_over": false,
+     "digest": "sha256:b20463aa255f1b31408cfa96673d3c77701ed5eff7e8ec651b98f5bca69df4d7"
+    },
+    {
+     "call": 25680,
+     "deliveries": 110,
+     "time_ms": 426967,
+     "steps": 25618,
+     "game_over": false,
+     "digest": "sha256:a5b41ce573fe6f6b054f87833a5e76683949f9d99cdda663d06143e91a3d118e"
+    },
+    {
+     "call": 25920,
+     "deliveries": 113,
+     "time_ms": 430950,
+     "steps": 25857,
+     "game_over": false,
+     "digest": "sha256:76640490e521ac147badd08f3adde731cd889651e8ccccc743c47e35779edf05"
+    },
+    {
+     "call": 26160,
+     "deliveries": 114,
+     "time_ms": 434950,
+     "steps": 26097,
+     "game_over": false,
+     "digest": "sha256:e3cb226e606a10bc14eadf347beeafccd447934a7b323aac5f7aab3d6cc99890"
+    },
+    {
+     "call": 26400,
+     "deliveries": 115,
+     "time_ms": 438917,
+     "steps": 26335,
+     "game_over": false,
+     "digest": "sha256:7bad570e1e6bc5f31f23adb1de111275ab795a726ff0829a24c12ef28294fd9d"
+    },
+    {
+     "call": 26640,
+     "deliveries": 116,
+     "time_ms": 442900,
+     "steps": 26574,
+     "game_over": false,
+     "digest": "sha256:00480178b39c89d18208e3578ba8d487d4292f1a6e469e0fbd27840945668901"
+    },
+    {
+     "call": 26880,
+     "deliveries": 116,
+     "time_ms": 446900,
+     "steps": 26814,
+     "game_over": false,
+     "digest": "sha256:4d8c76df8c4fac8e607438671c2d12640c77d77772fb27adf8fbe77d74e74803"
+    },
+    {
+     "call": 27120,
+     "deliveries": 116,
+     "time_ms": 450884,
+     "steps": 27053,
+     "game_over": false,
+     "digest": "sha256:2908b993e35379de66f20b43b42f727bb0cc029d4b6574955ea4c4ba198e41b1"
+    },
+    {
+     "call": 27360,
+     "deliveries": 120,
+     "time_ms": 454884,
+     "steps": 27293,
+     "game_over": false,
+     "digest": "sha256:8ba74dd876fc44bec1537c4fd305a23019ce10c2974c64f87c57d64f8c8c64b3"
+    },
+    {
+     "call": 27600,
+     "deliveries": 121,
+     "time_ms": 458884,
+     "steps": 27533,
+     "game_over": false,
+     "digest": "sha256:e0a60a572d32676e6e5df7fcbec3fb07d8c77955413b622cac16b2ad401f755e"
+    },
+    {
+     "call": 27840,
+     "deliveries": 125,
+     "time_ms": 462867,
+     "steps": 27772,
+     "game_over": false,
+     "digest": "sha256:bbcf16d705302dabda38af369f2a91b221afe1a7cac60098aabf11e536e76c61"
+    },
+    {
+     "call": 28080,
+     "deliveries": 126,
+     "time_ms": 466867,
+     "steps": 28012,
+     "game_over": false,
+     "digest": "sha256:c01dcfbd8e41e198a7b6da1e326d93cb22b664c50b30d80803f4a9e9f704e294"
+    },
+    {
+     "call": 28320,
+     "deliveries": 128,
+     "time_ms": 470867,
+     "steps": 28252,
+     "game_over": false,
+     "digest": "sha256:645cb4808c9766a995f60c62ea554ef3544b1b56920d88fa36b4759d86414555"
+    },
+    {
+     "call": 28560,
+     "deliveries": 129,
+     "time_ms": 474867,
+     "steps": 28492,
+     "game_over": false,
+     "digest": "sha256:a587a51d9b96d23636f1d49d3a8b99aa8226e22af51692145ed37399adfc2953"
+    },
+    {
+     "call": 28800,
+     "deliveries": 129,
+     "time_ms": 478867,
+     "steps": 28732,
+     "game_over": false,
+     "digest": "sha256:4f5f482e7a5d962a0512882d46bb362ede1c7f6bd5b5e88f989e133afc5bc3ba"
+    },
+    {
+     "call": 28868,
+     "deliveries": 129,
+     "time_ms": 480000,
+     "steps": 28800,
+     "game_over": false,
+     "digest": "sha256:8e503ab0c87e312370bd90b4a35fa1254c70b5d27b422978d113f3f74cfbda28"
+    }
+   ],
+   "final_state": {
+    "deliveries": 129,
+    "time_ms": 480000,
+    "steps": 28800,
+    "game_over": false,
+    "digest": "sha256:8e503ab0c87e312370bd90b4a35fa1254c70b5d27b422978d113f3f74cfbda28"
+   }
+  }
+ ]
+}

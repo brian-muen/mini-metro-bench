@@ -1,0 +1,20 @@
+{
+  "parent": "base",
+  "origin": "seed",
+  "round": 0,
+  "summary": "Zero-shot: how to use the four tools, nothing about strategy beyond the briefing.",
+  "reported": [
+    {
+      "model": "gpt-5.6-luna",
+      "split": "heldout",
+      "mean": 292,
+      "source": "meta/variants/README.md"
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "split": "heldout",
+      "mean": 520,
+      "source": "meta/variants/README.md"
+    }
+  ]
+}

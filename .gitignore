@@ -1,0 +1,33 @@
+*.pyc
+__pycache__/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
+.venv/
+/wandb/
+
+# Personal notes and local tooling
+/docs/gnn-architecture/
+/scripts/local_dashboard.py
+
+/.pixi/
+/output/
+/src/accel/*.so
+/src/accel/*.c
+/csim/build/
+
+# Coding-agent instructions and local config
+/AGENTS.md
+/CLAUDE.md
+CLAUDE.local.md
+/.claude/
+/.codex/
+/.cursor/
+/.mcp.json
+
+# Local API keys (never commit)
+.env
+.env.*
+!.env.example

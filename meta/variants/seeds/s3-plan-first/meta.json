@@ -1,0 +1,14 @@
+{
+  "parent": "base",
+  "origin": "seed",
+  "round": 0,
+  "summary": "s0 plus: write two lines (worst stations, the one change) before every advance. Best round-0 seed and root of every evolved harness.",
+  "reported": [
+    {
+      "model": "gpt-5.6-luna",
+      "split": "tune",
+      "mean": 258.33,
+      "source": "meta/variants/evolved/r1-a/RATIONALE.txt"
+    }
+  ]
+}

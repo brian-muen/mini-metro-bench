@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pi Runs</title>
+<link rel="stylesheet" href="/dashboard.css">
+</head>
+<body>
+<header class="top">
+  <h1>Pi runs</h1>
+  <nav class="tabs" aria-label="View">
+    <button type="button" data-view="runs" aria-pressed="true">Runs</button>
+    <button type="button" data-view="scores" aria-pressed="false">Scores</button>
+  </nav>
+  <div class="top-meta">
+    <span id="live-count"></span>
+    <span class="muted" id="updated">loading…</span>
+    <button type="button" class="icon" id="theme" title="Switch light or dark theme" aria-label="Switch theme">◐</button>
+  </div>
+</header>
+
+<div class="layout" id="view-runs">
+  <aside class="sidebar">
+    <input type="search" id="filter" placeholder="Filter by harness, model or seed" aria-label="Filter runs">
+    <div id="run-list" role="list"></div>
+    <div class="empty" id="no-runs" hidden>
+      No runs yet. Start some with <code>python scripts/meta_search.py</code>; this page lists
+      <code>&lt;results&gt;/&lt;harness&gt;@&lt;model&gt;/&lt;split&gt;/seed&lt;N&gt;</code>.
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="empty big" id="pick">Pick a run on the left to watch it.</div>
+    <section id="run" hidden>
+      <div class="run-head">
+        <div>
+          <h2 id="run-title"></h2>
+          <div class="muted" id="run-sub"></div>
+        </div>
+        <span id="run-status"></span>
+      </div>
+      <div class="banner" id="run-aborted" hidden></div>
+      <div class="tiles" id="tiles"></div>
+
+      <div class="viewer">
+        <div class="stage-col">
+          <div class="stage">
+            <img id="frame" alt="Game picture after the current call">
+            <div class="empty" id="no-frame" hidden>No picture saved for this call.</div>
+            <div class="stage-badge" id="stage-badge"></div>
+          </div>
+          <div class="transport">
+            <button type="button" class="icon" id="first" title="First call (Home)" aria-label="First call">⏮</button>
+            <button type="button" class="icon" id="prev-step" title="Previous model step (Shift+←)" aria-label="Previous model step">⇤</button>
+            <button type="button" class="icon" id="prev" title="Previous call (←)" aria-label="Previous call">◀</button>
+            <button type="button" class="icon play" id="play" title="Play or pause (Space)" aria-label="Play">▶</button>
+            <button type="button" class="icon" id="next" title="Next call (→)" aria-label="Next call">▶︎</button>
+            <button type="button" class="icon" id="next-step" title="Next model step (Shift+→)" aria-label="Next model step">⇥</button>
+            <button type="button" class="icon" id="last" title="Latest call (End)" aria-label="Latest call">⏭</button>
+            <input type="range" id="scrub" min="0" max="0" value="0" aria-label="Game call">
+            <span class="pos" id="pos"></span>
+            <select id="speed" aria-label="Playback speed">
+              <option value="2">2 calls/s</option>
+              <option value="5" selected>5 calls/s</option>
+              <option value="12">12 calls/s</option>
+              <option value="30">30 calls/s</option>
+            </select>
+            <button type="button" class="toggle" id="live" title="Follow the newest call while the game runs" aria-pressed="false">Live</button>
+          </div>
+          <figure class="chart" id="chart">
+            <figcaption>Passengers delivered over game time <span class="muted">· ticks mark rejected actions · click to jump</span></figcaption>
+            <svg role="img" aria-label="Passengers delivered over game time"></svg>
+            <div class="tooltip" hidden></div>
+          </figure>
+        </div>
+        <aside class="step-panel" id="step-panel" aria-live="polite"></aside>
+      </div>
+
+      <section class="card">
+        <h3>Model steps <span class="muted" id="steps-count"></span></h3>
+        <div class="table-wrap steps-wrap">
+          <table id="steps">
+            <thead><tr>
+              <th class="num">#</th><th class="num">Game time</th><th class="num">Delivered</th><th>Tool</th>
+              <th>What the model said</th><th class="num">Calls</th><th class="num">Rejected</th><th class="num">Cost</th>
+            </tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+</div>
+
+<main class="scores" id="view-scores" hidden>
+  <section class="card">
+    <h3>Harness and model scores</h3>
+    <div class="table-wrap">
+      <table id="groups">
+        <thead><tr>
+          <th>Model</th><th>Thinking</th><th>Split</th><th>Seeds <span class="muted">(deliveries)</span></th>
+          <th class="num">Finished</th><th class="bar-col">Mean</th><th class="num">Cost</th><th class="num">Per game</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="muted">The mean counts finished games only (status “game over”). Click a seed to watch it, or a harness row to fold it.</p>
+  </section>
+</main>
+
+<script src="/dashboard.js"></script>
+</body>
+</html>

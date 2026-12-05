@@ -1,0 +1,5 @@
+{
+  "parent": null,
+  "origin": "builtin",
+  "summary": "The plain game: the 10-line task prompt in harness/run.py, the strategy briefing, and the four raw tools (observe, act, advance, finish). No prompt.md, so the runner uses the built-in prompt."
+}

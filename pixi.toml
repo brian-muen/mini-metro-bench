@@ -1,0 +1,39 @@
+[workspace]
+name = "rl-mini-metro"
+channels = ["conda-forge"]
+platforms = [{ name = "macos-arm64", platform = "osx-arm64", macos = "14.0" }, { name = "linux-x64", platform = "linux-64", glibc = "2.28" }, "win-64"]
+
+[dependencies]
+python = "3.14.*"
+
+[pypi-dependencies]
+numpy = "==2.5.1"
+pygame-ce = "==2.5.7"
+shapely = "==2.1.2"
+shortuuid = "==1.0.13"
+moderngl = "==5.13.0"
+glcontext = "==3.1.0"
+pillow = "==13.0.0"
+
+[feature.dev.pypi-dependencies]
+ruff = "==0.15.12"
+pre-commit = "*"
+cython = "==3.3.0"
+setuptools = "==84.2.1"
+torch = "==2.13.0"
+wandb = "==0.31.0"
+
+[feature.dev.tasks]
+test = { cmd = "python -m unittest -v", env = { SDL_VIDEODRIVER = "dummy", SDL_AUDIODRIVER = "dummy" } }
+lint = "python -m ruff check ."
+format-check = "python -m ruff format --check ."
+build-accel = "python scripts/build_accel.py"
+build-csim = "make -C csim"
+train-bc = "python scripts/train_bc.py"
+train-ppo = "python scripts/train_ppo.py"
+train-grpo = "python scripts/train_grpo.py"
+play-agent = "python scripts/play_agent.py"
+play-batch = "python scripts/play_batch.py"
+
+[environments]
+dev = ["dev"]
